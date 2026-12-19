@@ -71,7 +71,7 @@ A dynamic showcase of projects pinned directly on my GitHub profile:
 **Active & Ongoing Projects**
 
 - **[Birthday-surprise](https://github.com/AlFaiaz/Birthday-surprise)**
-  <sub>`HTML` · ⚡ In Progress · updated 26d ago · [Live Demo](https://alfaiaz.github.io/Birthday-surprise/)</sub>
+  <sub>`HTML` · ⚡ In Progress · updated 27d ago · [Live Demo](https://alfaiaz.github.io/Birthday-surprise/)</sub>
 
 ---
 
