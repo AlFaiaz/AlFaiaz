@@ -6,19 +6,19 @@
     },
     {
       "name": "Birthday-surprise",
-      "days_since_push": 29.2
+      "days_since_push": 30.2
     },
     {
       "name": "Infinite-Cinema-Series-Network-ICSN",
-      "days_since_push": 82.8
+      "days_since_push": 83.8
     },
     {
       "name": "Hotel-Reservation-System",
-      "days_since_push": 108.9
+      "days_since_push": 109.9
     },
     {
       "name": "Customer-Support-Zone",
-      "days_since_push": 148.2
+      "days_since_push": 149.2
     }
   ],
   "classifications": {
@@ -48,10 +48,10 @@
       "\ud83c\udfa8 Frontend"
     ],
     "book-shop-management": [],
+    "TG-Project": [],
     "English-Janala": [
       "\ud83c\udfa8 Frontend"
     ],
-    "TG-Project": [],
     "Emergency-Hotline": [
       "\ud83c\udfa8 Frontend"
     ],
